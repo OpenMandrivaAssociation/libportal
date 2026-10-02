@@ -5,7 +5,7 @@
 
 Name: libportal
 Version: 0.10.0
-Release: 1
+Release: 2
 Source0: https://github.com/flatpak/libportal/archive/%{version}/%{name}-%{version}.tar.gz
 Summary: Async API for most Flatpak portals
 URL: https://github.com/flatpak/libportal
