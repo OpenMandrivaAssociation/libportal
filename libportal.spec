@@ -4,8 +4,8 @@
 %define devname %mklibname -d portal
 
 Name: libportal
-Version: 0.10.0
-Release: 2
+Version: 0.11.0
+Release: 1
 Source0: https://github.com/flatpak/libportal/archive/%{version}/%{name}-%{version}.tar.gz
 Summary: Async API for most Flatpak portals
 URL: https://github.com/flatpak/libportal
