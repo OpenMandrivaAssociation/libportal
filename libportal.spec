@@ -14,8 +14,6 @@ Group: System/Libraries
 BuildRequires: meson ninja
 BuildRequires: xmlto
 BuildRequires: systemd-macros
-BuildRequires: qt5-devel
-BuildRequires: pkgconfig(Qt5X11Extras)
 BuildRequires: cmake(Qt6Core)
 BuildRequires: cmake(Qt6Gui)
 BuildRequires: cmake(Qt6Test)
@@ -58,7 +56,7 @@ Async API for most Flatpak portals
 
 %prep
 %autosetup -p1
-%meson
+%meson -Dbackend-qt5=disabled
 
 %build
 %meson_build
@@ -81,7 +79,6 @@ Async API for most Flatpak portals
 %{_libdir}/pkgconfig/libportal.pc
 %{_libdir}/pkgconfig/libportal-gtk3.pc
 %{_libdir}/pkgconfig/libportal-gtk4.pc
-%{_libdir}/pkgconfig/libportal-qt5.pc
 %{_libdir}/pkgconfig/libportal-qt6.pc
 %{_datadir}/gir-1.0/Xdp-1.0.gir
 %{_datadir}/gir-1.0/XdpGtk3-1.0.gir
